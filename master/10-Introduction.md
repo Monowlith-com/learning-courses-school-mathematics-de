@@ -2,9 +2,9 @@
 document_id: "school_mathematics_de:introduction"
 series_id: school_mathematics_de:_index
 series_part: 1
-document_version: "0.1.0"
+document_version: "0.1.1"
 created: "2026-11-26"
-updated: "2026-11-26"
+updated: "2026-11-29"
 title: "Einführung – Mathematik"
 author: Stephan Kühn
 document_type: "Begleitmaterial"
@@ -24,33 +24,51 @@ license: CC BY-NC-SA 4.0 International
 
 ## Muster, Größen und Beziehungen {#S1}
 
-Mathematik untersucht Zahlen, Formen, Muster und Beziehungen. Sie hilft uns, eine Frage so genau zu stellen, dass wir eine Antwort begründen und überprüfen können. Wenn zwei Geschäfte unterschiedliche Rabatte anbieten, genügt es nicht, die Prozentzahlen zu vergleichen. Wir müssen auch wissen, auf welchen ursprünglichen Preis sich der Rabatt bezieht. Wenn eine Karte einen Weg verkleinert darstellt, brauchen wir eine Beziehung zwischen der Länge auf der Karte und der tatsächlichen Entfernung. In beiden Fällen macht Mathematik eine zunächst unübersichtliche Situation verständlicher.
+Mathematik untersucht Zahlen, Formen, Muster und Beziehungen. Sie hilft uns, eine Frage so genau zu stellen, dass wir eine Antwort begründen und überprüfen können. Anders als bei einer bloßen Rechnung geht es auch darum, allgemeine Eigenschaften zu entdecken und aus festgelegten Voraussetzungen logisch abzuleiten.
 
-Mathematik besteht deshalb nicht nur aus Rechenregeln. Ebenso wichtig ist, welche Größen eine Rolle spielen, wie sie zusammenhängen und welche Annahmen einer Rechnung zugrunde liegen. Eine richtige Rechnung kann zu einer unpassenden Antwort führen, wenn die Ausgangsfrage falsch verstanden wurde.
+Wenn zwei Geschäfte unterschiedliche Rabatte anbieten, genügt es nicht, die Prozentzahlen zu vergleichen. Wir müssen auch wissen, auf welchen ursprünglichen Preis sich der Rabatt bezieht. Wenn eine Karte einen Weg verkleinert darstellt, brauchen wir eine Beziehung zwischen der Länge auf der Karte und der tatsächlichen Entfernung. In beiden Fällen macht Mathematik eine zunächst unübersichtliche Situation verständlicher. Sie ermöglicht vergleichbare Entscheidungen, überprüfbare Planung und eine gemeinsame Sprache für die Wissenschaften.
 
 ## Wie mathematisches Denken entstand {#S2}
 
-Menschen entwickelten Zahlensysteme und geometrische Verfahren unter anderem zum Zählen, Messen, Bauen und Handeln. Aus solchen praktischen Fragen entstanden auch abstrakte Probleme: Warum gilt eine Beziehung für jedes rechtwinklige Dreieck und nicht nur für eine einzelne Zeichnung? Welche Zahlen können eine Gleichung erfüllen? Die Suche nach allgemeinen Begründungen machte die Mathematik zu einer eigenständigen Wissenschaft. Mit der Untersuchung von Veränderung und Zufall wuchs ihr Anwendungsbereich weiter. Heute dienen mathematische Modelle unter anderem der Beschreibung physikalischer Prozesse, technischen Konstruktionen und der Auswertung von Messdaten.
+Menschen entwickelten Zahlensysteme und geometrische Verfahren unter anderem zum Zählen, Messen, Bauen und Handeln. Neben praktischen Rechenverfahren entwickelten sich allgemeine Begründungen und Beweise. Im 17. Jahrhundert verband Descartes algebraische Verfahren mit geometrischen Fragestellungen; Newton und Leibniz entwickelten auf der Grundlage früherer Arbeiten die Infinitesimalrechnung weiter. Damit ließen sich beispielsweise Bewegungen und Flächen mit neuen Verfahren untersuchen. Die Entwicklung der Mathematik ist kein Werk einer einzelnen Person oder Kultur.
+
+## Welche Fragen stellt die Mathematik? {#S7}
+
+Warum gilt eine Beziehung für jedes rechtwinklige Dreieck und nicht nur für eine einzelne Zeichnung? Welche Zahlen können eine Gleichung erfüllen? Wie verändert sich eine Größe, wenn eine andere wächst? Wie lässt sich Zufall beschreiben? Solche Fragen unterscheiden sich von der bloßen Suche nach einem Zahlenwert: Sie richten sich auf Gültigkeitsbedingungen, Zusammenhänge und allgemeine Regeln.
+
+## Zahlen, Raum, Veränderung und Zufall {#S8}
+
+Arithmetik untersucht Zahlen und Rechenoperationen; die Algebra verwendet Variablen, um Beziehungen und Gleichungen allgemein auszudrücken. Geometrie hilft, Entfernungen, Flächen und räumliche Formen zu verstehen. Funktionen verbinden beide Sichtweisen: Eine Beziehung kann als Formel, Tabelle oder Graph dargestellt werden. Die Analysis untersucht Änderungsraten und angesammelte Größen, etwa Geschwindigkeit und zurückgelegten Weg. Wahrscheinlichkeit beschreibt Zufall anhand von Modellen, während Statistik beobachtete Daten zusammenfasst und auswertet. Ein Durchschnitt allein sagt beispielsweise noch nicht, ob die Einzelwerte dicht beieinanderliegen oder stark schwanken.
 
 ## Von einer Frage zu einem Modell {#S3}
 
 Stell dir vor, du planst eine Klassenfahrt. Der Bus kostet einen festen Betrag, zu dem für jede teilnehmende Person ein Eintrittspreis hinzukommt. Aus dieser Beschreibung kannst du eine Regel für die Gesamtkosten ableiten. Eine Tabelle hilft, verschiedene Teilnehmerzahlen zu vergleichen; ein Diagramm zeigt, wie die Kosten steigen. Mit einer Ungleichung kannst du untersuchen, für welche Teilnehmerzahlen das Budget ausreicht. Eine Ungleichung beschreibt häufig nicht nur eine einzige Lösung, sondern einen ganzen Bereich zulässiger Werte. Bei einer Klassenfahrt musst du anschließend noch berücksichtigen, dass Personen nur in ganzen Zahlen gezählt werden.
 
-Auch bei regelmäßigen Veränderungen kann eine mathematische Regel nützlich sein. Wenn du monatlich denselben Betrag sparst, entsteht eine geordnete Folge von Guthabenständen. Wenn sich der Betrag durch Zinsen verändert, kann die Entwicklung einem anderen Muster folgen. Aus einer Vorschrift für den nächsten Wert lassen sich weitere Werte berechnen. Ob ein Modell zur Wirklichkeit passt, hängt allerdings davon ab, ob seine Annahmen tatsächlich erfüllt sind.
+Auch bei regelmäßigen Veränderungen kann eine mathematische Regel nützlich sein. Wenn du monatlich denselben Betrag sparst, entsteht eine geordnete Folge von Guthabenständen. Wenn sich der Betrag durch Zinsen verändert, kann die Entwicklung einem anderen Muster folgen. Aus einer Vorschrift für den nächsten Wert lassen sich weitere Werte berechnen. Ob ein Modell zur Wirklichkeit passt, hängt allerdings davon ab, ob seine Annahmen tatsächlich erfüllt sind. Deshalb gehören das Prüfen von Einheiten, das Einsetzen von Beispielwerten und die Beurteilung des Ergebnisses im ursprünglichen Kontext zur Modellbildung.
+
+Mathematische Beweise haben eine andere Aufgabe als Modelltests. Viele zutreffende Beispiele können eine allgemeine Vermutung nahelegen, sie beweisen sie aber nicht. Ein Gegenbeispiel reicht aus, um eine allgemeine Behauptung zu widerlegen; ein Beweis muss aus den Voraussetzungen nachvollziehbar herleiten, warum die Aussage in allen erfassten Fällen gilt.
 
 ## Warum Mathematik im Alltag zählt {#S4}
 
-Geometrie hilft, Entfernungen, Flächen und räumliche Formen zu verstehen. Funktionen beschreiben Beziehungen zwischen Größen, beispielsweise zwischen Zeit und zurückgelegter Strecke. In der Oberstufe lernst du, Änderungen und angesammelte Größen genauer zu untersuchen. Wahrscheinlichkeit und Statistik helfen dir, Daten und Unsicherheit einzuordnen. Ein Durchschnitt allein sagt beispielsweise noch nicht, ob die Einzelwerte dicht beieinanderliegen oder stark schwanken. Bei einer Umfrage kommt es darauf an, wer befragt wurde und wie die Fragen gestellt wurden.
+Bei einer Renovierung lässt sich aus den Maßen eines Zimmers der Flächenbedarf für Bodenbeläge bestimmen. Funktionen können Kosten verschiedener Stromtarife vergleichbar machen, wenn Grundpreis und Verbrauch bekannt sind. In einer Umfrage helfen statistische Größen, Antworten einzuordnen; es kommt jedoch auch darauf an, wer befragt wurde und wie die Fragen gestellt wurden. Mathematik liefert nachvollziehbare Antworten, aber sie ersetzt nicht die Prüfung, ob die Frage und die verwendeten Daten sinnvoll sind.
 
-Solche Überlegungen sind im Alltag, in technischen Berufen und in der Wissenschaft gleichermaßen wichtig. Mathematik liefert nachvollziehbare Antworten, aber sie ersetzt nicht die Prüfung, ob die Frage und die verwendeten Daten sinnvoll sind.
+## Mathematik und ihre Nachbarfächer {#S9}
 
-## Was du in diesem Kurs lernst {#S5}
+Die Physik verwendet Gleichungen, um Zusammenhänge zwischen messbaren Größen auszudrücken, und prüft ihre Modelle durch Beobachtung und Experiment. Die Informatik nutzt Logik und mathematische Strukturen, um Algorithmen zu beschreiben und ihren Aufwand zu untersuchen. In Wirtschaft und Sozialwissenschaften helfen Statistik und Modelle, Daten und Entscheidungen zu untersuchen. Mathematik stellt dafür Verfahren bereit; welche Annahmen und Daten in der jeweiligen Anwendung angemessen sind, muss auch das betreffende Fach klären.
 
-Du beginnst mit den Grundlagen der Sekundarstufe I: Zahlen, Termen, Gleichungen, Funktionen, Geometrie und Daten. Darauf aufbauend erschließt du dir die drei großen Arbeitsbereiche der Oberstufe, Analysis, analytische Geometrie und Stochastik. Ergänzungen zu algebraischen Verfahren sowie Wahlvertiefungen zu komplexen Zahlen, Folgen, Matrizen, Zahlentheorie und Datenanalyse eröffnen weitere Perspektiven. Du lernst dabei, Darstellungen zu wechseln, Ergebnisse zu kontrollieren und zu erklären, warum ein Verfahren funktioniert.
+## Daten, digitale Werkzeuge und ihre Grenzen {#S10}
 
-Für den Einstieg genügt die Bereitschaft, die Grundrechenarten zu üben. Fehler sind dabei nützliche Hinweise auf Zusammenhänge, die du noch nicht verstanden hast. Die [Kursübersicht](20-Overview.md) zeigt den gesamten Umfang; der [Studienweg](50-Study-Path.md) unterscheidet Grundlagen und Wahlvertiefungen. Für konkrete Abiturprüfungen gelten zusätzlich die jeweiligen Lehrplan- und Prüfungsvorgaben.
+Digitale Werkzeuge erleichtern die Auswertung von Daten und das Untersuchen mathematischer Modelle. In der Mathematik- und Statistikdidaktik werden deshalb auch datenbasierte Modellierung und maschinelles Lernen als Themen für die Schule untersucht. Ein Programm kann zum Beispiel anhand vorhandener Daten eine Vorhersage erstellen. Ob diese auch bei neuen Daten zuverlässig ist, muss gesondert geprüft werden. Ein überzeugendes Diagramm oder eine passende Kurve allein garantiert keine verlässliche Erklärung.
+
+## Ausblick: mathematisch begründen und prüfen {#S5}
+
+Mathematisches Denken verbindet genaue Fragen, allgemeine Regeln, logische Begründungen und den kritischen Umgang mit Modellen. Die [Kursübersicht](20-Overview.md) zeigt, wie diese Denkweisen von der Sekundarstufe I bis zur Oberstufe systematisch aufgebaut werden; der [Studienweg](50-Study-Path.md) unterscheidet Grundlagen und Wahlvertiefungen.
 
 ## Quellen {#S6}
 
 - [OpenStax – Intermediate Algebra 2e, 2.5 Solve Linear Inequalities](https://openstax.org/books/intermediate-algebra-2e/pages/2-5-solve-linear-inequalities) · Abschnitt Graph Inequalities on the Number Line; Lösungsbereiche und Ungleichungen · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-26
 - [OpenStax – Calculus Volume 2, 5.1 Sequences](https://openstax.org/books/calculus-volume-2/pages/5-1-sequences) · Abschnitt Terminology of Sequences; geordnete Folgen und rekursive Vorschriften · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-26
+- [Oscar Levin – Discrete Mathematics: An Open Introduction, Proof by Induction](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html) · Beweisstruktur und allgemeine Aussagen · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24
+- [University of St Andrews / MacTutor – An overview of the history of mathematics](https://mathshistory.st-andrews.ac.uk/HistTopics/History_overview/) · 17. Jahrhundert; Algebra, Geometrie und Infinitesimalrechnung · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29
+- [SIAM / COMAP – Guidelines for Assessment and Instruction in Mathematical Modeling Education (GAIMME) Second Edition](https://www.siam.org/publications/reports/guidelines-for-assessment-and-instruction-in-mathematical-modeling-education/) · GAIMME Second Edition und Contents; Modellbildung als Werkzeug zur Problemlösung · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29
+- [ICMI – Newsletter December 2024](https://www.mathunion.org/icmi/icmi-newsletter-december-2024) · § 4.3; datenbasierte Modellierung, KI und Grenzen von Vorhersagen · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29

@@ -2,9 +2,9 @@
 document_id: school_mathematics_de:quellenverzeichnis
 series_id: school_mathematics_de:_index
 series_part: 56
-document_version: 0.1.5
+document_version: 0.1.6
 created: '2026-11-12'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Quellenverzeichnis
 author: Stephan Kühn
 document_type: Begleitmaterial
@@ -42,7 +42,7 @@ Die folgenden Belege ergänzen das historische Verzeichnis. Bereits dort aufgef�
 - [Serlo – Rechnen mit Bruchtermen](https://de.serlo.org/mathe/156343/rechnen-mit-bruchtermen) · M3-L1: Abschnitt 4, Definitionsmenge und Erhalt beim Vereinfachen; dort rationale Grundmenge, hier ausdrücklich reelle Grundmenge · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M3-L1](30-M03-L01.md#S8)
 - [Serlo – Bruchgleichungen lösen](https://de.serlo.org/mathe/1851/bruchgleichungen-loesen) · M3-L1: Vorgehensweise und Ausschluss unzulässiger Kandidaten · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M3-L1](30-M03-L01.md#S8)
 - [Serlo – (Lineare) Ungleichungen](https://de.serlo.org/mathe/82843/lineare-ungleichungen) · M3-L2: Umkehr des Ungleichheitszeichens bei negativer Multiplikation oder Division · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M3-L2](30-M03-L02.md#S9)
-- [Oscar Levin – Discrete Mathematics: An Open Introduction, Proof by Induction](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html) · M5-L1: Induktionsprinzip und Beweisstruktur · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M5-L1](30-M05-L01.md#S8)
+- [Oscar Levin – Discrete Mathematics: An Open Introduction, Proof by Induction](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html) · M5-L1: Induktionsprinzip und Beweisstruktur · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M5-L1](30-M05-L01.md#S8) · [Einführung](10-Introduction.md)
 - [Veerman – Fermat’s Little Theorem and Primality Testing](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/An_Introduction_to_Number_Theory_%28Veerman%29/05%3A_Modular_Arithmetic_and_Primes/5.03%3A_New_Page) · M7-L2: § 5.3 · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M7-L2](30-M07-L02.md#S8)
 - [Dumas and McCarthy – Fermat’s Little Theorem](https://math.libretexts.org/Bookshelves/Mathematical_Logic_and_Proof/Transition_to_Higher_Mathematics_%28Dumas_and_McCarthy%29/07%3A_New_Page/7.04%3A_New_Page) · M7-L2: § 7.4 · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M7-L2](30-M07-L02.md#S8)
 - [MIT 18.310 – Michel Goemans, Modular Arithmetic and Elementary Algebra (2015)](https://math.mit.edu/~goemans/18310S15/modarithm-algebra-notes.pdf) · M7-L1: §§ 1–2, pp. 1–4; M7-L2: §§ 4–5, pp. 6–8 · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M7-L1](30-M07-L01.md#S8), [M7-L2](30-M07-L02.md#S8)
@@ -60,6 +60,10 @@ Die folgenden Belege ergänzen das historische Verzeichnis. Bereits dort aufgef�
 - [Rafael A. Irizarry – Introduction to Data Science, 19.5 Simpson’s paradox](https://rafalab.dfci.harvard.edu/dsbook/association-is-not-causation.html) · M8-L1: 19.5 · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M8-L1](30-M08-L01.md#S8)
 - [University of Massachusetts Boston – The Mandelbrot Set](https://www.math.umb.edu/~lbnguyen/blog/mandelbrot.html) · M4-L2: Definition und Fluchtkriterium, Theoreme 1 und 2 · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M4-L2](30-M04-L02.md#S8)
 - [Monash University – Correlation and least squares regression line](https://www.monash.edu/student-academic-success/mathematics/linear-regression-and-linear-relations/correlation-and-least-squares-regression-line) · M8-L1: Pearson coefficient, least squares, interpolation · Zuletzt abgerufen: 2026-11-24 · Inhaltlich geprüft: 2026-11-24 · [M8-L1](30-M08-L01.md#S8)
+
+- [University of St Andrews / MacTutor – An overview of the history of mathematics](https://mathshistory.st-andrews.ac.uk/HistTopics/History_overview/) · 17. Jahrhundert; Algebra, Geometrie und Infinitesimalrechnung · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [SIAM / COMAP – Guidelines for Assessment and Instruction in Mathematical Modeling Education (GAIMME) Second Edition](https://www.siam.org/publications/reports/guidelines-for-assessment-and-instruction-in-mathematical-modeling-education/) · GAIMME Second Edition und Contents; Modellbildung als Werkzeug zur Problemlösung · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
+- [ICMI – Newsletter December 2024](https://www.mathunion.org/icmi/icmi-newsletter-december-2024) · § 4.3; datenbasierte Modellierung, KI und Grenzen von Vorhersagen · Zuletzt abgerufen: 2026-11-29 · Inhaltlich geprüft: 2026-11-29 · [Einführung](10-Introduction.md)
 
 ## Weitere vorhandene Verweise {#S2}
 
