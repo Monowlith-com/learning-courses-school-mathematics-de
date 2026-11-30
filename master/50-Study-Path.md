@@ -136,7 +136,7 @@ Die folgenden Lernwege ordnen die 52 Lektionen in vier Bereiche ein: Sekundarstu
 
 Die Einteilung dient der Orientierung; verbindlich sind die jeweiligen Lehrpläne und Prüfungsvorgaben.
 
-- [Kultusministerkonferenz – Allgemeine Bildung](https://www.kmk.org/downloads-dokumente/beschluesse-und-veroeffentlichungen/bildung-/-schule/allgemeine-bildung.html) · Sekundarstufe I, Sekundarstufe II und Abitur; allgemeine Orientierung zu Bildungsvorgaben · Abrufdatum unbekannt · Inhaltlich geprüft: 2026-11-26
+- [Kultusministerkonferenz – Allgemeine Bildung](https://www.kmk.org/downloads-dokumente/beschluesse-und-veroeffentlichungen/bildung-/-schule/allgemeine-bildung.html) · Sekundarstufe I, Sekundarstufe II und Abitur; allgemeine Orientierung zu Bildungsvorgaben · Zuletzt abgerufen: 2026-11-22 · Inhaltlich geprüft: 2026-11-26
 
 ## Lernkontrolle und alternative Einstiege {#S4}
 
